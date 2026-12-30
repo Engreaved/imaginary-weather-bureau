@@ -1,0 +1,23 @@
+Extra signals after vocabulary expansion (seeds 101, 202, 303)
+
+--- signal 101 ---
+FORECAST FOR BRAMBLEWICK
+Sky: a ceiling of pewter drawn with a soft pencil.
+Wind: a cool current sliding under the day like a plate.
+Temperature: ten degrees, with a wind-chill of mild foreboding.
+Advisory: Do not argue with a puddle; it has home advantage.
+
+--- signal 202 ---
+FORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT
+Sky: the air rinsed clean after an argument of rain.
+Wind: a nervous wind that starts every sentence twice.
+Temperature: a tropical twenty-eight in the sun and a temperate twelve in the shade.
+Advisory: If it rains, take it personally only in a decorative way.
+
+--- signal 303 ---
+FORECAST FOR VELLICHOR-ON-SEA
+Sky: intermittent drizzle with theatrical timing.
+Wind: a breeze with a folded note in its pocket.
+Temperature: twenty-one degrees by noon, then a vague shrug.
+Advisory: Let the kettle make the first announcement of the day.
+
