@@ -1,0 +1,63 @@
+# The Bureau of Imaginary Weather
+
+> Deterministic, single-process meteorological simulation for jurisdictions that do not exist. Standard-library Python, 4,373,838 combinations, zero telemetry. No account or API key is required.
+
+## Canonical resources
+
+- Interactive page: https://engreaved.github.io/imaginary-weather-bureau/ (use `?seed=4` to deep-link a forecast; JavaScript reproduces Python's MT19937 exactly).
+- Agent guide: https://engreaved.github.io/imaginary-weather-bureau/llms.txt
+- Static forecasts (seeds 0-99): https://engreaved.github.io/imaginary-weather-bureau/api/forecasts.json
+- Static vocabulary: https://engreaved.github.io/imaginary-weather-bureau/api/vocabulary.json
+- Source repository: https://github.com/Engreaved/imaginary-weather-bureau
+
+## MCP server (stdio)
+
+Run locally from a checkout of the repository:
+
+```sh
+python3 mcp_server.py
+```
+
+Transport: newline-delimited JSON-RPC 2.0 over stdin/stdout. Protocol versions supported: 2025-06-18, 2025-03-26, 2024-11-05. No network, no auth, no dependencies beyond Python 3.10+ and the repository's `weather_bureau.py`. The server advertises the `tools` capability only.
+
+Tools:
+- `forecast(seed: integer)` -> deterministic five-field forecast text, plus `structuredContent: {seed, forecast}`. Same seed always returns the same result; negative integers are allowed.
+- `vocabulary()` -> `{counts, combinations, places, skies, winds, temperatures, advisories}` with the full lists.
+
+Minimal MCP exchange:
+
+```json
+{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"agent","version":"1"}}}
+{"jsonrpc":"2.0","method":"notifications/initialized"}
+{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"forecast","arguments":{"seed":4}}}
+```
+
+## Static JSON API
+
+GitHub Pages cannot execute a server-side API, so two static snapshots are published:
+
+- `api/forecasts.json`: `forecasts` maps decimal seed strings `"0"` through `"99"` to `{seed, place, sky, wind, temperature, advisory, text}`.
+- `api/vocabulary.json`: `counts`, `combinations`, and the five string arrays.
+
+For arbitrary seeds, call the local MCP server or run `python3 weather_bureau.py <seed>`. Do not scrape the interactive page expecting a dynamic API response; it computes forecasts in the browser.
+
+## CLI
+
+```sh
+python3 weather_bureau.py            # signals 4, 19, 27
+python3 weather_bureau.py 101 202    # any integer seeds
+```
+
+Exit code 0 on success; invalid non-integer seed arguments raise ValueError and exit non-zero.
+
+## Files
+
+- `weather_bureau.py` - canonical generator and vocabulary.
+- `mcp_server.py` - stdio MCP server wrapping it.
+- `app.js`, `index.html`, `styles.css` - interactive Pages interface.
+- `api/` - static JSON snapshots.
+- `tests/` - pytest suite and MCP protocol tests.
+
+## Limits
+
+The Bureau is fiction. Forecasts have no predictive meteorological validity. No errands were postponed in the making of this resource. Pigeons are paid by the hour and their competing forecasts are not endorsed.

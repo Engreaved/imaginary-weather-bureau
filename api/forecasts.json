@@ -1,0 +1,910 @@
+{
+  "bureau": "imaginary-weather-bureau",
+  "seed_range": {
+    "first": 0,
+    "last": 99
+  },
+  "note": "Static snapshot for seeds 0-99. For arbitrary seeds use weather_bureau.py or mcp_server.py; same deterministic algorithm.",
+  "forecasts": {
+    "0": {
+      "seed": 0,
+      "place": "SAINT EXPEDITUS OF THE ROUNDABOUT",
+      "sky": "sunlight arriving slightly out of breath",
+      "wind": "almost no wind, just a suggestion of draught",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "If someone offers you a map, ask whether it knows where it is going.",
+      "text": "--- signal 0 ---\nFORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT\nSky: sunlight arriving slightly out of breath.\nWind: almost no wind, just a suggestion of draught.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: If someone offers you a map, ask whether it knows where it is going."
+    },
+    "1": {
+      "seed": 1,
+      "place": "PORT OBLIVION",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "gusts carrying the scent of someone else’s toast",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Postpone all errands that require a straight face.",
+      "text": "--- signal 1 ---\nFORECAST FOR PORT OBLIVION\nSky: clouds like poorly folded sheets.\nWind: gusts carrying the scent of someone else’s toast.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Postpone all errands that require a straight face."
+    },
+    "2": {
+      "seed": 2,
+      "place": "VELLICHOR-ON-SEA",
+      "sky": "a thin rain of brass tacks",
+      "wind": "gusts carrying the scent of someone else’s toast",
+      "temperature": "ten degrees, with a wind-chill of mild foreboding",
+      "advisory": "Carry a spare minute in case the day runs long.",
+      "text": "--- signal 2 ---\nFORECAST FOR VELLICHOR-ON-SEA\nSky: a thin rain of brass tacks.\nWind: gusts carrying the scent of someone else’s toast.\nTemperature: ten degrees, with a wind-chill of mild foreboding.\nAdvisory: Carry a spare minute in case the day runs long."
+    },
+    "3": {
+      "seed": 3,
+      "place": "THE PARISH OF BORROWED UMBRELLAS",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "a low of eleven, with an unexplained humming",
+      "advisory": "Return all borrowed umbrellas before the weather notices.",
+      "text": "--- signal 3 ---\nFORECAST FOR THE PARISH OF BORROWED UMBRELLAS\nSky: clouds like poorly folded sheets.\nWind: a cool current sliding under the day like a plate.\nTemperature: a low of eleven, with an unexplained humming.\nAdvisory: Return all borrowed umbrellas before the weather notices."
+    },
+    "4": {
+      "seed": 4,
+      "place": "THE PARISH OF BORROWED UMBRELLAS",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "thirteen degrees, exactly as promised, which is annoying",
+      "advisory": "Carry a small biscuit for emergencies. The definition of emergency is yours.",
+      "text": "--- signal 4 ---\nFORECAST FOR THE PARISH OF BORROWED UMBRELLAS\nSky: low clouds rearranging themselves into a queue.\nWind: a steady breeze from the margin of the page.\nTemperature: thirteen degrees, exactly as promised, which is annoying.\nAdvisory: Carry a small biscuit for emergencies. The definition of emergency is yours."
+    },
+    "5": {
+      "seed": 5,
+      "place": "THREE KETTLES",
+      "sky": "a sky in the middle of deciding something",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "thirty-one degrees in the market square, twenty in the shade of the town hall",
+      "advisory": "Carry a spoon. You will not need it, but it will make you feel prepared.",
+      "text": "--- signal 5 ---\nFORECAST FOR THREE KETTLES\nSky: a sky in the middle of deciding something.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: thirty-one degrees in the market square, twenty in the shade of the town hall.\nAdvisory: Carry a spoon. You will not need it, but it will make you feel prepared."
+    },
+    "6": {
+      "seed": 6,
+      "place": "BRAMBLEWICK",
+      "sky": "a thin rain of brass tacks",
+      "wind": "a nervous wind that starts every sentence twice",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "The pigeons have issued a competing forecast. Ignore it; they are paid by the hour.",
+      "text": "--- signal 6 ---\nFORECAST FOR BRAMBLEWICK\nSky: a thin rain of brass tacks.\nWind: a nervous wind that starts every sentence twice.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: The pigeons have issued a competing forecast. Ignore it; they are paid by\n          the hour."
+    },
+    "7": {
+      "seed": 7,
+      "place": "NETTLEBED JUNCTION",
+      "sky": "a sky the color of unanswered letters",
+      "wind": "almost-calm interrupted by one rude puff",
+      "temperature": "four degrees, rising to a reluctant maybe",
+      "advisory": "Best hour: the one immediately after the kettle sings.",
+      "text": "--- signal 7 ---\nFORECAST FOR NETTLEBED JUNCTION\nSky: a sky the color of unanswered letters.\nWind: almost-calm interrupted by one rude puff.\nTemperature: four degrees, rising to a reluctant maybe.\nAdvisory: Best hour: the one immediately after the kettle sings."
+    },
+    "8": {
+      "seed": 8,
+      "place": "THE PARISH OF BORROWED UMBRELLAS",
+      "sky": "a scatter of rain like dropped pins",
+      "wind": "almost-calm interrupted by one rude puff",
+      "temperature": "a low of eleven, with an unexplained humming",
+      "advisory": "Take the long way around the square; the short way is thinking about you.",
+      "text": "--- signal 8 ---\nFORECAST FOR THE PARISH OF BORROWED UMBRELLAS\nSky: a scatter of rain like dropped pins.\nWind: almost-calm interrupted by one rude puff.\nTemperature: a low of eleven, with an unexplained humming.\nAdvisory: Take the long way around the square; the short way is thinking about you."
+    },
+    "9": {
+      "seed": 9,
+      "place": "CINDERFORD-BY-THE-TIDE",
+      "sky": "a clear sky with one official exception",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Wear a hat of moderate opinion. The atmosphere respects a balanced silhouette.",
+      "text": "--- signal 9 ---\nFORECAST FOR CINDERFORD-BY-THE-TIDE\nSky: a clear sky with one official exception.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Wear a hat of moderate opinion. The atmosphere respects a balanced\n          silhouette."
+    },
+    "10": {
+      "seed": 10,
+      "place": "BRAMBLEWICK",
+      "sky": "unseasonal sunlight, slightly overripe",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "nineteen degrees, softening toward evening",
+      "advisory": "Let the kettle make the first announcement of the day.",
+      "text": "--- signal 10 ---\nFORECAST FOR BRAMBLEWICK\nSky: unseasonal sunlight, slightly overripe.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: nineteen degrees, softening toward evening.\nAdvisory: Let the kettle make the first announcement of the day."
+    },
+    "11": {
+      "seed": 11,
+      "place": "CINDERFORD-BY-THE-TIDE",
+      "sky": "twilight arriving early with its coat already buttoned",
+      "wind": "wind off the hills with grass in its teeth",
+      "temperature": "five degrees above freezing and bravely pretending otherwise",
+      "advisory": "If someone offers you a map, ask whether it knows where it is going.",
+      "text": "--- signal 11 ---\nFORECAST FOR CINDERFORD-BY-THE-TIDE\nSky: twilight arriving early with its coat already buttoned.\nWind: wind off the hills with grass in its teeth.\nTemperature: five degrees above freezing and bravely pretending otherwise.\nAdvisory: If someone offers you a map, ask whether it knows where it is going."
+    },
+    "12": {
+      "seed": 12,
+      "place": "THE DISTRICT OF UNCLAIMED SUNDAYS",
+      "sky": "a sky in the middle of deciding something",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "ten degrees, with a wind-chill of mild foreboding",
+      "advisory": "Wear a hat of moderate opinion. The atmosphere respects a balanced silhouette.",
+      "text": "--- signal 12 ---\nFORECAST FOR THE DISTRICT OF UNCLAIMED SUNDAYS\nSky: a sky in the middle of deciding something.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: ten degrees, with a wind-chill of mild foreboding.\nAdvisory: Wear a hat of moderate opinion. The atmosphere respects a balanced\n          silhouette."
+    },
+    "13": {
+      "seed": 13,
+      "place": "HARROWGATE-UNDER-LINT",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "a small wind that keeps changing its mind",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "If you meet a coincidence, do not follow it home.",
+      "text": "--- signal 13 ---\nFORECAST FOR HARROWGATE-UNDER-LINT\nSky: low clouds rearranging themselves into a queue.\nWind: a small wind that keeps changing its mind.\nTemperature: a low of six and a high of perhaps.\nAdvisory: If you meet a coincidence, do not follow it home."
+    },
+    "14": {
+      "seed": 14,
+      "place": "UPPER MOTHLIGHT",
+      "sky": "a clear sky with one official exception",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "A second cup of tea is medically unnecessary and spiritually mandatory.",
+      "text": "--- signal 14 ---\nFORECAST FOR UPPER MOTHLIGHT\nSky: a clear sky with one official exception.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: a low of six and a high of perhaps.\nAdvisory: A second cup of tea is medically unnecessary and spiritually mandatory."
+    },
+    "15": {
+      "seed": 15,
+      "place": "LOWER MERIDIAN",
+      "sky": "low cloud made of forgotten lullabies",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "four degrees, rising to a reluctant maybe",
+      "advisory": "If approached by a rumour, decline to subscribe.",
+      "text": "--- signal 15 ---\nFORECAST FOR LOWER MERIDIAN\nSky: low cloud made of forgotten lullabies.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: four degrees, rising to a reluctant maybe.\nAdvisory: If approached by a rumour, decline to subscribe."
+    },
+    "16": {
+      "seed": 16,
+      "place": "THE VILLAGE OF ONE LONG AFTERNOON",
+      "sky": "a sky of neatly filed grievances, mostly grey",
+      "wind": "a nervous wind that starts every sentence twice",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Wear sensible shoes. The pavement is in a mood.",
+      "text": "--- signal 16 ---\nFORECAST FOR THE VILLAGE OF ONE LONG AFTERNOON\nSky: a sky of neatly filed grievances, mostly grey.\nWind: a nervous wind that starts every sentence twice.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Wear sensible shoes. The pavement is in a mood."
+    },
+    "17": {
+      "seed": 17,
+      "place": "LITTLE INDECISION",
+      "sky": "sunlight arriving slightly out of breath",
+      "wind": "a slow thermal rising out of someone’s afternoon tea",
+      "temperature": "ten degrees, with a wind-chill of mild foreboding",
+      "advisory": "If the sky asks for feedback, say “atmospheric.”",
+      "text": "--- signal 17 ---\nFORECAST FOR LITTLE INDECISION\nSky: sunlight arriving slightly out of breath.\nWind: a slow thermal rising out of someone’s afternoon tea.\nTemperature: ten degrees, with a wind-chill of mild foreboding.\nAdvisory: If the sky asks for feedback, say “atmospheric.”"
+    },
+    "18": {
+      "seed": 18,
+      "place": "THE MUNICIPAL TOWNSHIP OF ALMOST TUESDAY",
+      "sky": "fog with excellent posture",
+      "wind": "wind off the hills with grass in its teeth",
+      "temperature": "twenty-six degrees and getting ideas",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 18 ---\nFORECAST FOR THE MUNICIPAL TOWNSHIP OF ALMOST TUESDAY\nSky: fog with excellent posture.\nWind: wind off the hills with grass in its teeth.\nTemperature: twenty-six degrees and getting ideas.\nAdvisory: Do not lend money to a clock."
+    },
+    "19": {
+      "seed": 19,
+      "place": "VELLICHOR-ON-SEA",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "thirty-one degrees in the market square, twenty in the shade of the town hall",
+      "advisory": "Take the long way around the square; the short way is thinking about you.",
+      "text": "--- signal 19 ---\nFORECAST FOR VELLICHOR-ON-SEA\nSky: brief, emphatic sunshine followed by rumour.\nWind: a steady breeze from the margin of the page.\nTemperature: thirty-one degrees in the market square, twenty in the shade of the town hall.\nAdvisory: Take the long way around the square; the short way is thinking about you."
+    },
+    "20": {
+      "seed": 20,
+      "place": "PORT OBLIVION",
+      "sky": "a sky in the middle of deciding something",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "twenty-six degrees and getting ideas",
+      "advisory": "Let the kettle make the first announcement of the day.",
+      "text": "--- signal 20 ---\nFORECAST FOR PORT OBLIVION\nSky: a sky in the middle of deciding something.\nWind: a steady breeze from the margin of the page.\nTemperature: twenty-six degrees and getting ideas.\nAdvisory: Let the kettle make the first announcement of the day."
+    },
+    "21": {
+      "seed": 21,
+      "place": "THE MUNICIPAL TOWNSHIP OF ALMOST TUESDAY",
+      "sky": "sunlight arriving slightly out of breath",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Carry a small biscuit for emergencies. The definition of emergency is yours.",
+      "text": "--- signal 21 ---\nFORECAST FOR THE MUNICIPAL TOWNSHIP OF ALMOST TUESDAY\nSky: sunlight arriving slightly out of breath.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Carry a small biscuit for emergencies. The definition of emergency is yours."
+    },
+    "22": {
+      "seed": 22,
+      "place": "PORT OBLIVION",
+      "sky": "intermittent drizzle with theatrical timing",
+      "wind": "a wind from the direction of an old argument",
+      "temperature": "five degrees above freezing and bravely pretending otherwise",
+      "advisory": "If approached by a rumour, decline to subscribe.",
+      "text": "--- signal 22 ---\nFORECAST FOR PORT OBLIVION\nSky: intermittent drizzle with theatrical timing.\nWind: a wind from the direction of an old argument.\nTemperature: five degrees above freezing and bravely pretending otherwise.\nAdvisory: If approached by a rumour, decline to subscribe."
+    },
+    "23": {
+      "seed": 23,
+      "place": "THE FREE PORT OF SLIGHT DELAY",
+      "sky": "a thin rain of brass tacks",
+      "wind": "a wind from the direction of an old argument",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Wear sensible shoes. The pavement is in a mood.",
+      "text": "--- signal 23 ---\nFORECAST FOR THE FREE PORT OF SLIGHT DELAY\nSky: a thin rain of brass tacks.\nWind: a wind from the direction of an old argument.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Wear sensible shoes. The pavement is in a mood."
+    },
+    "24": {
+      "seed": 24,
+      "place": "SAINT EXPEDITUS OF THE ROUNDABOUT",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "a small wind that keeps changing its mind",
+      "temperature": "twenty-three degrees with a hint of theatrical thunder",
+      "advisory": "If approached by a rumour, decline to subscribe.",
+      "text": "--- signal 24 ---\nFORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT\nSky: clouds like poorly folded sheets.\nWind: a small wind that keeps changing its mind.\nTemperature: twenty-three degrees with a hint of theatrical thunder.\nAdvisory: If approached by a rumour, decline to subscribe."
+    },
+    "25": {
+      "seed": 25,
+      "place": "SAINT EXPEDITUS OF THE ROUNDABOUT",
+      "sky": "low cloud made of forgotten lullabies",
+      "wind": "a breeze with a folded note in its pocket",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "A hat is recommended; a dignified hat is optional.",
+      "text": "--- signal 25 ---\nFORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT\nSky: low cloud made of forgotten lullabies.\nWind: a breeze with a folded note in its pocket.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: A hat is recommended; a dignified hat is optional."
+    },
+    "26": {
+      "seed": 26,
+      "place": "LOWER MERIDIAN",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "sixteen degrees with the warmth of a recently vacated chair",
+      "advisory": "The pigeons have issued a competing forecast. Ignore it; they are paid by the hour.",
+      "text": "--- signal 26 ---\nFORECAST FOR LOWER MERIDIAN\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: sixteen degrees with the warmth of a recently vacated chair.\nAdvisory: The pigeons have issued a competing forecast. Ignore it; they are paid by\n          the hour."
+    },
+    "27": {
+      "seed": 27,
+      "place": "THE AUTONOMOUS BOROUGH OF NEXT WEEK",
+      "sky": "a sky of neatly filed grievances, mostly grey",
+      "wind": "gusts that rattle the shutters and apologise afterward",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Take the long way around the square; the short way is thinking about you.",
+      "text": "--- signal 27 ---\nFORECAST FOR THE AUTONOMOUS BOROUGH OF NEXT WEEK\nSky: a sky of neatly filed grievances, mostly grey.\nWind: gusts that rattle the shutters and apologise afterward.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Take the long way around the square; the short way is thinking about you."
+    },
+    "28": {
+      "seed": 28,
+      "place": "UPPER MOTHLIGHT",
+      "sky": "a sky the color of unanswered letters",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 28 ---\nFORECAST FOR UPPER MOTHLIGHT\nSky: a sky the color of unanswered letters.\nWind: a cool current sliding under the day like a plate.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: Do not lend money to a clock."
+    },
+    "29": {
+      "seed": 29,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "a thin rain of brass tacks",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Best hour: the one immediately after the kettle sings.",
+      "text": "--- signal 29 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: a thin rain of brass tacks.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Best hour: the one immediately after the kettle sings."
+    },
+    "30": {
+      "seed": 30,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "a wind from the direction of an old argument",
+      "temperature": "twenty-three degrees with a hint of theatrical thunder",
+      "advisory": "A second cup of tea is medically unnecessary and spiritually mandatory.",
+      "text": "--- signal 30 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: low clouds rearranging themselves into a queue.\nWind: a wind from the direction of an old argument.\nTemperature: twenty-three degrees with a hint of theatrical thunder.\nAdvisory: A second cup of tea is medically unnecessary and spiritually mandatory."
+    },
+    "31": {
+      "seed": 31,
+      "place": "THE GLASS BOROUGH OF NETTLE",
+      "sky": "a sky of neatly filed grievances, mostly grey",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "thirteen degrees, exactly as promised, which is annoying",
+      "advisory": "Wear a hat of moderate opinion. The atmosphere respects a balanced silhouette.",
+      "text": "--- signal 31 ---\nFORECAST FOR THE GLASS BOROUGH OF NETTLE\nSky: a sky of neatly filed grievances, mostly grey.\nWind: a steady breeze from the margin of the page.\nTemperature: thirteen degrees, exactly as promised, which is annoying.\nAdvisory: Wear a hat of moderate opinion. The atmosphere respects a balanced\n          silhouette."
+    },
+    "32": {
+      "seed": 32,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "one warm updraught, rising from a hidden argument between starlings",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "The afternoon will improve, or at least become more interesting.",
+      "text": "--- signal 32 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: one warm updraught, rising from a hidden argument between starlings.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: The afternoon will improve, or at least become more interesting."
+    },
+    "33": {
+      "seed": 33,
+      "place": "BRAMBLEWICK",
+      "sky": "high cirrus arranged like a rumour",
+      "wind": "wind from the harbour, smelling of rope and delayed departures",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Carry a small biscuit for emergencies. The definition of emergency is yours.",
+      "text": "--- signal 33 ---\nFORECAST FOR BRAMBLEWICK\nSky: high cirrus arranged like a rumour.\nWind: wind from the harbour, smelling of rope and delayed departures.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Carry a small biscuit for emergencies. The definition of emergency is yours."
+    },
+    "34": {
+      "seed": 34,
+      "place": "LITTLE INDECISION",
+      "sky": "a scatter of rain like dropped pins",
+      "wind": "a wind with no destination, only errands",
+      "temperature": "a high of seventeen and a half sincere degrees",
+      "advisory": "Carry a spare minute in case the day runs long.",
+      "text": "--- signal 34 ---\nFORECAST FOR LITTLE INDECISION\nSky: a scatter of rain like dropped pins.\nWind: a wind with no destination, only errands.\nTemperature: a high of seventeen and a half sincere degrees.\nAdvisory: Carry a spare minute in case the day runs long."
+    },
+    "35": {
+      "seed": 35,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "afternoon light with the texture of old paper",
+      "wind": "one warm updraught, rising from a hidden argument between starlings",
+      "temperature": "twenty-six degrees and getting ideas",
+      "advisory": "If it rains, take it personally only in a decorative way.",
+      "text": "--- signal 35 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: afternoon light with the texture of old paper.\nWind: one warm updraught, rising from a hidden argument between starlings.\nTemperature: twenty-six degrees and getting ideas.\nAdvisory: If it rains, take it personally only in a decorative way."
+    },
+    "36": {
+      "seed": 36,
+      "place": "NETTLEBED JUNCTION",
+      "sky": "unseasonal sunlight, slightly overripe",
+      "wind": "a wind from the direction of an old argument",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Delay all serious thoughts until after the next meal.",
+      "text": "--- signal 36 ---\nFORECAST FOR NETTLEBED JUNCTION\nSky: unseasonal sunlight, slightly overripe.\nWind: a wind from the direction of an old argument.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Delay all serious thoughts until after the next meal."
+    },
+    "37": {
+      "seed": 37,
+      "place": "THREE KETTLES",
+      "sky": "a thin rain of brass tacks",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "four degrees, rising to a reluctant maybe",
+      "advisory": "A hat is recommended; a dignified hat is optional.",
+      "text": "--- signal 37 ---\nFORECAST FOR THREE KETTLES\nSky: a thin rain of brass tacks.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: four degrees, rising to a reluctant maybe.\nAdvisory: A hat is recommended; a dignified hat is optional."
+    },
+    "38": {
+      "seed": 38,
+      "place": "THE AUTONOMOUS BOROUGH OF NEXT WEEK",
+      "sky": "sunlight arriving slightly out of breath",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "an even twelve degrees, like a held breath",
+      "advisory": "Best hour: the one immediately after the kettle sings.",
+      "text": "--- signal 38 ---\nFORECAST FOR THE AUTONOMOUS BOROUGH OF NEXT WEEK\nSky: sunlight arriving slightly out of breath.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: an even twelve degrees, like a held breath.\nAdvisory: Best hour: the one immediately after the kettle sings."
+    },
+    "39": {
+      "seed": 39,
+      "place": "LOWER MERIDIAN",
+      "sky": "a sky in the middle of deciding something",
+      "wind": "almost-calm interrupted by one rude puff",
+      "temperature": "a high of seventeen and a half sincere degrees",
+      "advisory": "Take the long way around the square; the short way is thinking about you.",
+      "text": "--- signal 39 ---\nFORECAST FOR LOWER MERIDIAN\nSky: a sky in the middle of deciding something.\nWind: almost-calm interrupted by one rude puff.\nTemperature: a high of seventeen and a half sincere degrees.\nAdvisory: Take the long way around the square; the short way is thinking about you."
+    },
+    "40": {
+      "seed": 40,
+      "place": "CINDERFORD-BY-THE-TIDE",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "four degrees, rising to a reluctant maybe",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 40 ---\nFORECAST FOR CINDERFORD-BY-THE-TIDE\nSky: clouds like poorly folded sheets.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: four degrees, rising to a reluctant maybe.\nAdvisory: Do not lend money to a clock."
+    },
+    "41": {
+      "seed": 41,
+      "place": "SAINT EXPEDITUS OF THE ROUNDABOUT",
+      "sky": "afternoon light with the texture of old paper",
+      "wind": "wind from the harbour, smelling of rope and delayed departures",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "Delay all serious thoughts until after the next meal.",
+      "text": "--- signal 41 ---\nFORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT\nSky: afternoon light with the texture of old paper.\nWind: wind from the harbour, smelling of rope and delayed departures.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: Delay all serious thoughts until after the next meal."
+    },
+    "42": {
+      "seed": 42,
+      "place": "THE AUTONOMOUS BOROUGH OF NEXT WEEK",
+      "sky": "fog with excellent posture",
+      "wind": "a wind from the direction of an old argument",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 42 ---\nFORECAST FOR THE AUTONOMOUS BOROUGH OF NEXT WEEK\nSky: fog with excellent posture.\nWind: a wind from the direction of an old argument.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Do not lend money to a clock."
+    },
+    "43": {
+      "seed": 43,
+      "place": "VELLICHOR-ON-SEA",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "one warm updraught, rising from a hidden argument between starlings",
+      "temperature": "five degrees above freezing and bravely pretending otherwise",
+      "advisory": "Return all borrowed umbrellas before the weather notices.",
+      "text": "--- signal 43 ---\nFORECAST FOR VELLICHOR-ON-SEA\nSky: low clouds rearranging themselves into a queue.\nWind: one warm updraught, rising from a hidden argument between starlings.\nTemperature: five degrees above freezing and bravely pretending otherwise.\nAdvisory: Return all borrowed umbrellas before the weather notices."
+    },
+    "44": {
+      "seed": 44,
+      "place": "THE HANGING TOWN OF FOLDED MAPS",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "an even twelve degrees, like a held breath",
+      "advisory": "If approached by a rumour, decline to subscribe.",
+      "text": "--- signal 44 ---\nFORECAST FOR THE HANGING TOWN OF FOLDED MAPS\nSky: brief, emphatic sunshine followed by rumour.\nWind: a cool current sliding under the day like a plate.\nTemperature: an even twelve degrees, like a held breath.\nAdvisory: If approached by a rumour, decline to subscribe."
+    },
+    "45": {
+      "seed": 45,
+      "place": "HARROWGATE-UNDER-LINT",
+      "sky": "sunlight arriving slightly out of breath",
+      "wind": "a nervous wind that starts every sentence twice",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Best hour: the one immediately after the kettle sings.",
+      "text": "--- signal 45 ---\nFORECAST FOR HARROWGATE-UNDER-LINT\nSky: sunlight arriving slightly out of breath.\nWind: a nervous wind that starts every sentence twice.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Best hour: the one immediately after the kettle sings."
+    },
+    "46": {
+      "seed": 46,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "high, pale overcast, professionally unbothered",
+      "wind": "almost no wind, just a suggestion of draught",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "A hat is recommended; a dignified hat is optional.",
+      "text": "--- signal 46 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: high, pale overcast, professionally unbothered.\nWind: almost no wind, just a suggestion of draught.\nTemperature: a low of six and a high of perhaps.\nAdvisory: A hat is recommended; a dignified hat is optional."
+    },
+    "47": {
+      "seed": 47,
+      "place": "THE VILLAGE OF ONE LONG AFTERNOON",
+      "sky": "a thin rain of brass tacks",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "sixteen degrees with the warmth of a recently vacated chair",
+      "advisory": "Do not argue with a puddle; it has home advantage.",
+      "text": "--- signal 47 ---\nFORECAST FOR THE VILLAGE OF ONE LONG AFTERNOON\nSky: a thin rain of brass tacks.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: sixteen degrees with the warmth of a recently vacated chair.\nAdvisory: Do not argue with a puddle; it has home advantage."
+    },
+    "48": {
+      "seed": 48,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "afternoon light with the texture of old paper",
+      "wind": "one warm updraught, rising from a hidden argument between starlings",
+      "temperature": "sixteen degrees with the warmth of a recently vacated chair",
+      "advisory": "The afternoon will improve, or at least become more interesting.",
+      "text": "--- signal 48 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: afternoon light with the texture of old paper.\nWind: one warm updraught, rising from a hidden argument between starlings.\nTemperature: sixteen degrees with the warmth of a recently vacated chair.\nAdvisory: The afternoon will improve, or at least become more interesting."
+    },
+    "49": {
+      "seed": 49,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "a scatter of rain like dropped pins",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "an even twelve degrees, like a held breath",
+      "advisory": "Best avoid decisions larger than a loaf of bread before noon.",
+      "text": "--- signal 49 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: a scatter of rain like dropped pins.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: an even twelve degrees, like a held breath.\nAdvisory: Best avoid decisions larger than a loaf of bread before noon."
+    },
+    "50": {
+      "seed": 50,
+      "place": "THE DISTRICT OF UNCLAIMED SUNDAYS",
+      "sky": "a sky in the middle of deciding something",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "The afternoon will improve, or at least become more interesting.",
+      "text": "--- signal 50 ---\nFORECAST FOR THE DISTRICT OF UNCLAIMED SUNDAYS\nSky: a sky in the middle of deciding something.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: a low of six and a high of perhaps.\nAdvisory: The afternoon will improve, or at least become more interesting."
+    },
+    "51": {
+      "seed": 51,
+      "place": "THE PARISH OF BORROWED UMBRELLAS",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 51 ---\nFORECAST FOR THE PARISH OF BORROWED UMBRELLAS\nSky: brief, emphatic sunshine followed by rumour.\nWind: a cool current sliding under the day like a plate.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: Do not lend money to a clock."
+    },
+    "52": {
+      "seed": 52,
+      "place": "HARROWGATE-UNDER-LINT",
+      "sky": "unseasonal sunlight, slightly overripe",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "nineteen degrees, softening toward evening",
+      "advisory": "If it rains, take it personally only in a decorative way.",
+      "text": "--- signal 52 ---\nFORECAST FOR HARROWGATE-UNDER-LINT\nSky: unseasonal sunlight, slightly overripe.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: nineteen degrees, softening toward evening.\nAdvisory: If it rains, take it personally only in a decorative way."
+    },
+    "53": {
+      "seed": 53,
+      "place": "THREE KETTLES",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "wind off the hills with grass in its teeth",
+      "temperature": "thirty-one degrees in the market square, twenty in the shade of the town hall",
+      "advisory": "The afternoon will improve, or at least become more interesting.",
+      "text": "--- signal 53 ---\nFORECAST FOR THREE KETTLES\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: wind off the hills with grass in its teeth.\nTemperature: thirty-one degrees in the market square, twenty in the shade of the town hall.\nAdvisory: The afternoon will improve, or at least become more interesting."
+    },
+    "54": {
+      "seed": 54,
+      "place": "PORT OBLIVION",
+      "sky": "thin fog that smells faintly of libraries",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Carry a small biscuit for emergencies. The definition of emergency is yours.",
+      "text": "--- signal 54 ---\nFORECAST FOR PORT OBLIVION\nSky: thin fog that smells faintly of libraries.\nWind: a cool current sliding under the day like a plate.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Carry a small biscuit for emergencies. The definition of emergency is yours."
+    },
+    "55": {
+      "seed": 55,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "one warm updraught, rising from a hidden argument between starlings",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Carry a spare minute in case the day runs long.",
+      "text": "--- signal 55 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: one warm updraught, rising from a hidden argument between starlings.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Carry a spare minute in case the day runs long."
+    },
+    "56": {
+      "seed": 56,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "low cloud made of forgotten lullabies",
+      "wind": "a nervous wind that starts every sentence twice",
+      "temperature": "thirty-one degrees in the market square, twenty in the shade of the town hall",
+      "advisory": "If the sky asks for feedback, say “atmospheric.”",
+      "text": "--- signal 56 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: low cloud made of forgotten lullabies.\nWind: a nervous wind that starts every sentence twice.\nTemperature: thirty-one degrees in the market square, twenty in the shade of the town hall.\nAdvisory: If the sky asks for feedback, say “atmospheric.”"
+    },
+    "57": {
+      "seed": 57,
+      "place": "VELLICHOR-ON-SEA",
+      "sky": "a scatter of rain like dropped pins",
+      "wind": "a wind with no destination, only errands",
+      "temperature": "a high of seventeen and a half sincere degrees",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 57 ---\nFORECAST FOR VELLICHOR-ON-SEA\nSky: a scatter of rain like dropped pins.\nWind: a wind with no destination, only errands.\nTemperature: a high of seventeen and a half sincere degrees.\nAdvisory: Do not lend money to a clock."
+    },
+    "58": {
+      "seed": 58,
+      "place": "BRAMBLEWICK",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "a breeze with a folded note in its pocket",
+      "temperature": "twenty-three degrees with a hint of theatrical thunder",
+      "advisory": "The pigeons have issued a competing forecast. Ignore it; they are paid by the hour.",
+      "text": "--- signal 58 ---\nFORECAST FOR BRAMBLEWICK\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: a breeze with a folded note in its pocket.\nTemperature: twenty-three degrees with a hint of theatrical thunder.\nAdvisory: The pigeons have issued a competing forecast. Ignore it; they are paid by\n          the hour."
+    },
+    "59": {
+      "seed": 59,
+      "place": "THE PARISH OF BORROWED UMBRELLAS",
+      "sky": "a thin rain of brass tacks",
+      "wind": "wind off the hills with grass in its teeth",
+      "temperature": "a high of seventeen and a half sincere degrees",
+      "advisory": "Wear a hat of moderate opinion. The atmosphere respects a balanced silhouette.",
+      "text": "--- signal 59 ---\nFORECAST FOR THE PARISH OF BORROWED UMBRELLAS\nSky: a thin rain of brass tacks.\nWind: wind off the hills with grass in its teeth.\nTemperature: a high of seventeen and a half sincere degrees.\nAdvisory: Wear a hat of moderate opinion. The atmosphere respects a balanced\n          silhouette."
+    },
+    "60": {
+      "seed": 60,
+      "place": "THE FREE PORT OF SLIGHT DELAY",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "a wind with no destination, only errands",
+      "temperature": "a low of eleven, with an unexplained humming",
+      "advisory": "A second cup of tea is medically unnecessary and spiritually mandatory.",
+      "text": "--- signal 60 ---\nFORECAST FOR THE FREE PORT OF SLIGHT DELAY\nSky: low clouds rearranging themselves into a queue.\nWind: a wind with no destination, only errands.\nTemperature: a low of eleven, with an unexplained humming.\nAdvisory: A second cup of tea is medically unnecessary and spiritually mandatory."
+    },
+    "61": {
+      "seed": 61,
+      "place": "THE DISTRICT OF UNCLAIMED SUNDAYS",
+      "sky": "high cirrus arranged like a rumour",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "twenty-three degrees with a hint of theatrical thunder",
+      "advisory": "Consider doing one thing badly for the pleasure of it.",
+      "text": "--- signal 61 ---\nFORECAST FOR THE DISTRICT OF UNCLAIMED SUNDAYS\nSky: high cirrus arranged like a rumour.\nWind: a cool current sliding under the day like a plate.\nTemperature: twenty-three degrees with a hint of theatrical thunder.\nAdvisory: Consider doing one thing badly for the pleasure of it."
+    },
+    "62": {
+      "seed": 62,
+      "place": "BRAMBLEWICK",
+      "sky": "high cirrus arranged like a rumour",
+      "wind": "gusts carrying the scent of someone else’s toast",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "Delay all serious thoughts until after the next meal.",
+      "text": "--- signal 62 ---\nFORECAST FOR BRAMBLEWICK\nSky: high cirrus arranged like a rumour.\nWind: gusts carrying the scent of someone else’s toast.\nTemperature: a low of six and a high of perhaps.\nAdvisory: Delay all serious thoughts until after the next meal."
+    },
+    "63": {
+      "seed": 63,
+      "place": "CINDERFORD-BY-THE-TIDE",
+      "sky": "thin fog that smells faintly of libraries",
+      "wind": "a slow thermal rising out of someone’s afternoon tea",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Carry a small biscuit for emergencies. The definition of emergency is yours.",
+      "text": "--- signal 63 ---\nFORECAST FOR CINDERFORD-BY-THE-TIDE\nSky: thin fog that smells faintly of libraries.\nWind: a slow thermal rising out of someone’s afternoon tea.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Carry a small biscuit for emergencies. The definition of emergency is yours."
+    },
+    "64": {
+      "seed": 64,
+      "place": "THE DISTRICT OF UNCLAIMED SUNDAYS",
+      "sky": "fog with excellent posture",
+      "wind": "almost-calm interrupted by one rude puff",
+      "temperature": "sixteen degrees with the warmth of a recently vacated chair",
+      "advisory": "If you meet a coincidence, do not follow it home.",
+      "text": "--- signal 64 ---\nFORECAST FOR THE DISTRICT OF UNCLAIMED SUNDAYS\nSky: fog with excellent posture.\nWind: almost-calm interrupted by one rude puff.\nTemperature: sixteen degrees with the warmth of a recently vacated chair.\nAdvisory: If you meet a coincidence, do not follow it home."
+    },
+    "65": {
+      "seed": 65,
+      "place": "THE HANGING TOWN OF FOLDED MAPS",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "a slow thermal rising out of someone’s afternoon tea",
+      "temperature": "thirty-one degrees in the market square, twenty in the shade of the town hall",
+      "advisory": "If it rains, take it personally only in a decorative way.",
+      "text": "--- signal 65 ---\nFORECAST FOR THE HANGING TOWN OF FOLDED MAPS\nSky: low clouds rearranging themselves into a queue.\nWind: a slow thermal rising out of someone’s afternoon tea.\nTemperature: thirty-one degrees in the market square, twenty in the shade of the town hall.\nAdvisory: If it rains, take it personally only in a decorative way."
+    },
+    "66": {
+      "seed": 66,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "Consider doing one thing badly for the pleasure of it.",
+      "text": "--- signal 66 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: low clouds rearranging themselves into a queue.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: a low of six and a high of perhaps.\nAdvisory: Consider doing one thing badly for the pleasure of it."
+    },
+    "67": {
+      "seed": 67,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "fog with excellent posture",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "five degrees above freezing and bravely pretending otherwise",
+      "advisory": "Wear sensible shoes. The pavement is in a mood.",
+      "text": "--- signal 67 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: fog with excellent posture.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: five degrees above freezing and bravely pretending otherwise.\nAdvisory: Wear sensible shoes. The pavement is in a mood."
+    },
+    "68": {
+      "seed": 68,
+      "place": "CINDERFORD-BY-THE-TIDE",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "Wear sensible shoes. The pavement is in a mood.",
+      "text": "--- signal 68 ---\nFORECAST FOR CINDERFORD-BY-THE-TIDE\nSky: brief, emphatic sunshine followed by rumour.\nWind: a steady breeze from the margin of the page.\nTemperature: a low of six and a high of perhaps.\nAdvisory: Wear sensible shoes. The pavement is in a mood."
+    },
+    "69": {
+      "seed": 69,
+      "place": "VELLICHOR-ON-SEA",
+      "sky": "fog with excellent posture",
+      "wind": "a small wind that keeps changing its mind",
+      "temperature": "twenty-one degrees by noon, then a vague shrug",
+      "advisory": "Avoid machinery that insists it knows best.",
+      "text": "--- signal 69 ---\nFORECAST FOR VELLICHOR-ON-SEA\nSky: fog with excellent posture.\nWind: a small wind that keeps changing its mind.\nTemperature: twenty-one degrees by noon, then a vague shrug.\nAdvisory: Avoid machinery that insists it knows best."
+    },
+    "70": {
+      "seed": 70,
+      "place": "UPPER MOTHLIGHT",
+      "sky": "low clouds rearranging themselves into a queue",
+      "wind": "wind off the hills with grass in its teeth",
+      "temperature": "five degrees above freezing and bravely pretending otherwise",
+      "advisory": "Wear a hat of moderate opinion. The atmosphere respects a balanced silhouette.",
+      "text": "--- signal 70 ---\nFORECAST FOR UPPER MOTHLIGHT\nSky: low clouds rearranging themselves into a queue.\nWind: wind off the hills with grass in its teeth.\nTemperature: five degrees above freezing and bravely pretending otherwise.\nAdvisory: Wear a hat of moderate opinion. The atmosphere respects a balanced\n          silhouette."
+    },
+    "71": {
+      "seed": 71,
+      "place": "NETTLEBED JUNCTION",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a wind from the direction of an old argument",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Wear a hat of moderate opinion. The atmosphere respects a balanced silhouette.",
+      "text": "--- signal 71 ---\nFORECAST FOR NETTLEBED JUNCTION\nSky: brief, emphatic sunshine followed by rumour.\nWind: a wind from the direction of an old argument.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Wear a hat of moderate opinion. The atmosphere respects a balanced\n          silhouette."
+    },
+    "72": {
+      "seed": 72,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "a clear sky with one official exception",
+      "wind": "a small wind that keeps changing its mind",
+      "temperature": "ten degrees, with a wind-chill of mild foreboding",
+      "advisory": "The afternoon will improve, or at least become more interesting.",
+      "text": "--- signal 72 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: a clear sky with one official exception.\nWind: a small wind that keeps changing its mind.\nTemperature: ten degrees, with a wind-chill of mild foreboding.\nAdvisory: The afternoon will improve, or at least become more interesting."
+    },
+    "73": {
+      "seed": 73,
+      "place": "HARROWGATE-UNDER-LINT",
+      "sky": "fog with excellent posture",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "nineteen degrees, softening toward evening",
+      "advisory": "Let the kettle make the first announcement of the day.",
+      "text": "--- signal 73 ---\nFORECAST FOR HARROWGATE-UNDER-LINT\nSky: fog with excellent posture.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: nineteen degrees, softening toward evening.\nAdvisory: Let the kettle make the first announcement of the day."
+    },
+    "74": {
+      "seed": 74,
+      "place": "THREE KETTLES",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "twenty-six degrees and getting ideas",
+      "advisory": "Postpone all errands that require a straight face.",
+      "text": "--- signal 74 ---\nFORECAST FOR THREE KETTLES\nSky: brief, emphatic sunshine followed by rumour.\nWind: a steady breeze from the margin of the page.\nTemperature: twenty-six degrees and getting ideas.\nAdvisory: Postpone all errands that require a straight face."
+    },
+    "75": {
+      "seed": 75,
+      "place": "CINDERFORD-BY-THE-TIDE",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "a round-the-houses breeze that has lost the address",
+      "temperature": "five degrees above freezing and bravely pretending otherwise",
+      "advisory": "The pigeons have issued a competing forecast. Ignore it; they are paid by the hour.",
+      "text": "--- signal 75 ---\nFORECAST FOR CINDERFORD-BY-THE-TIDE\nSky: clouds like poorly folded sheets.\nWind: a round-the-houses breeze that has lost the address.\nTemperature: five degrees above freezing and bravely pretending otherwise.\nAdvisory: The pigeons have issued a competing forecast. Ignore it; they are paid by\n          the hour."
+    },
+    "76": {
+      "seed": 76,
+      "place": "THE VILLAGE OF ONE LONG AFTERNOON",
+      "sky": "thin fog that smells faintly of libraries",
+      "wind": "almost-calm interrupted by one rude puff",
+      "temperature": "twenty-three degrees with a hint of theatrical thunder",
+      "advisory": "If the sky asks for feedback, say “atmospheric.”",
+      "text": "--- signal 76 ---\nFORECAST FOR THE VILLAGE OF ONE LONG AFTERNOON\nSky: thin fog that smells faintly of libraries.\nWind: almost-calm interrupted by one rude puff.\nTemperature: twenty-three degrees with a hint of theatrical thunder.\nAdvisory: If the sky asks for feedback, say “atmospheric.”"
+    },
+    "77": {
+      "seed": 77,
+      "place": "HARROWGATE-UNDER-LINT",
+      "sky": "afternoon light with the texture of old paper",
+      "wind": "a breeze with a folded note in its pocket",
+      "temperature": "a low of six and a high of perhaps",
+      "advisory": "Take the long way around the square; the short way is thinking about you.",
+      "text": "--- signal 77 ---\nFORECAST FOR HARROWGATE-UNDER-LINT\nSky: afternoon light with the texture of old paper.\nWind: a breeze with a folded note in its pocket.\nTemperature: a low of six and a high of perhaps.\nAdvisory: Take the long way around the square; the short way is thinking about you."
+    },
+    "78": {
+      "seed": 78,
+      "place": "LOWER MERIDIAN",
+      "sky": "fog with excellent posture",
+      "wind": "a slow thermal rising out of someone’s afternoon tea",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "Trust the locals about weather and nobody about the shortest route.",
+      "text": "--- signal 78 ---\nFORECAST FOR LOWER MERIDIAN\nSky: fog with excellent posture.\nWind: a slow thermal rising out of someone’s afternoon tea.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: Trust the locals about weather and nobody about the shortest route."
+    },
+    "79": {
+      "seed": 79,
+      "place": "PORT OBLIVION",
+      "sky": "thin fog that smells faintly of libraries",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 79 ---\nFORECAST FOR PORT OBLIVION\nSky: thin fog that smells faintly of libraries.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: Do not lend money to a clock."
+    },
+    "80": {
+      "seed": 80,
+      "place": "HARROWGATE-UNDER-LINT",
+      "sky": "high, pale overcast, professionally unbothered",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "a tropical twenty-eight in the sun and a temperate twelve in the shade",
+      "advisory": "Return all borrowed umbrellas before the weather notices.",
+      "text": "--- signal 80 ---\nFORECAST FOR HARROWGATE-UNDER-LINT\nSky: high, pale overcast, professionally unbothered.\nWind: a cool current sliding under the day like a plate.\nTemperature: a tropical twenty-eight in the sun and a temperate twelve in the shade.\nAdvisory: Return all borrowed umbrellas before the weather notices."
+    },
+    "81": {
+      "seed": 81,
+      "place": "LITTLE INDECISION",
+      "sky": "thin fog that smells faintly of libraries",
+      "wind": "a draught from a door left open in a previous chapter",
+      "temperature": "sixteen degrees with the warmth of a recently vacated chair",
+      "advisory": "Keep one window open for rumours and one closed for draughts.",
+      "text": "--- signal 81 ---\nFORECAST FOR LITTLE INDECISION\nSky: thin fog that smells faintly of libraries.\nWind: a draught from a door left open in a previous chapter.\nTemperature: sixteen degrees with the warmth of a recently vacated chair.\nAdvisory: Keep one window open for rumours and one closed for draughts."
+    },
+    "82": {
+      "seed": 82,
+      "place": "PORT OBLIVION",
+      "sky": "a sky of neatly filed grievances, mostly grey",
+      "wind": "the sort of wind that rearranges hat brims and opinions",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "Carry a spare minute in case the day runs long.",
+      "text": "--- signal 82 ---\nFORECAST FOR PORT OBLIVION\nSky: a sky of neatly filed grievances, mostly grey.\nWind: the sort of wind that rearranges hat brims and opinions.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: Carry a spare minute in case the day runs long."
+    },
+    "83": {
+      "seed": 83,
+      "place": "THE DISTRICT OF UNCLAIMED SUNDAYS",
+      "sky": "thin fog that smells faintly of libraries",
+      "wind": "gusts carrying the scent of someone else’s toast",
+      "temperature": "a low of eleven, with an unexplained humming",
+      "advisory": "The correct answer to “what’s the forecast?” is “yes, probably.”",
+      "text": "--- signal 83 ---\nFORECAST FOR THE DISTRICT OF UNCLAIMED SUNDAYS\nSky: thin fog that smells faintly of libraries.\nWind: gusts carrying the scent of someone else’s toast.\nTemperature: a low of eleven, with an unexplained humming.\nAdvisory: The correct answer to “what’s the forecast?” is “yes, probably.”"
+    },
+    "84": {
+      "seed": 84,
+      "place": "THE FREE PORT OF SLIGHT DELAY",
+      "sky": "unseasonal sunlight, slightly overripe",
+      "wind": "a nervous wind that starts every sentence twice",
+      "temperature": "a high of seventeen and a half sincere degrees",
+      "advisory": "If someone offers you a map, ask whether it knows where it is going.",
+      "text": "--- signal 84 ---\nFORECAST FOR THE FREE PORT OF SLIGHT DELAY\nSky: unseasonal sunlight, slightly overripe.\nWind: a nervous wind that starts every sentence twice.\nTemperature: a high of seventeen and a half sincere degrees.\nAdvisory: If someone offers you a map, ask whether it knows where it is going."
+    },
+    "85": {
+      "seed": 85,
+      "place": "LOWER MERIDIAN",
+      "sky": "a clear sky with one official exception",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "twenty-six degrees and getting ideas",
+      "advisory": "Delay all serious thoughts until after the next meal.",
+      "text": "--- signal 85 ---\nFORECAST FOR LOWER MERIDIAN\nSky: a clear sky with one official exception.\nWind: a steady breeze from the margin of the page.\nTemperature: twenty-six degrees and getting ideas.\nAdvisory: Delay all serious thoughts until after the next meal."
+    },
+    "86": {
+      "seed": 86,
+      "place": "THE GLASS BOROUGH OF NETTLE",
+      "sky": "twilight arriving early with its coat already buttoned",
+      "wind": "a draught from a door left open in a previous chapter",
+      "temperature": "a high of seventeen and a half sincere degrees",
+      "advisory": "Put a note in your pocket reminding you that nobody asked you to be sensible.",
+      "text": "--- signal 86 ---\nFORECAST FOR THE GLASS BOROUGH OF NETTLE\nSky: twilight arriving early with its coat already buttoned.\nWind: a draught from a door left open in a previous chapter.\nTemperature: a high of seventeen and a half sincere degrees.\nAdvisory: Put a note in your pocket reminding you that nobody asked you to be\n          sensible."
+    },
+    "87": {
+      "seed": 87,
+      "place": "PORT OBLIVION",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "an even twelve degrees, like a held breath",
+      "advisory": "A second cup of tea is medically unnecessary and spiritually mandatory.",
+      "text": "--- signal 87 ---\nFORECAST FOR PORT OBLIVION\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: a cool current sliding under the day like a plate.\nTemperature: an even twelve degrees, like a held breath.\nAdvisory: A second cup of tea is medically unnecessary and spiritually mandatory."
+    },
+    "88": {
+      "seed": 88,
+      "place": "SAINT EXPEDITUS OF THE ROUNDABOUT",
+      "sky": "a ceiling of pewter drawn with a soft pencil",
+      "wind": "a draught from a door left open in a previous chapter",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "A hat is recommended; a dignified hat is optional.",
+      "text": "--- signal 88 ---\nFORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT\nSky: a ceiling of pewter drawn with a soft pencil.\nWind: a draught from a door left open in a previous chapter.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: A hat is recommended; a dignified hat is optional."
+    },
+    "89": {
+      "seed": 89,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "a clear sky with one official exception",
+      "wind": "gusts that rattle the shutters and apologise afterward",
+      "temperature": "a low of eleven, with an unexplained humming",
+      "advisory": "Return all borrowed umbrellas before the weather notices.",
+      "text": "--- signal 89 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: a clear sky with one official exception.\nWind: gusts that rattle the shutters and apologise afterward.\nTemperature: a low of eleven, with an unexplained humming.\nAdvisory: Return all borrowed umbrellas before the weather notices."
+    },
+    "90": {
+      "seed": 90,
+      "place": "LOWER MERIDIAN",
+      "sky": "a thin rain of brass tacks",
+      "wind": "a nervous wind that starts every sentence twice",
+      "temperature": "eighteen degrees if you stand out of the wind",
+      "advisory": "A hat is recommended; a dignified hat is optional.",
+      "text": "--- signal 90 ---\nFORECAST FOR LOWER MERIDIAN\nSky: a thin rain of brass tacks.\nWind: a nervous wind that starts every sentence twice.\nTemperature: eighteen degrees if you stand out of the wind.\nAdvisory: A hat is recommended; a dignified hat is optional."
+    },
+    "91": {
+      "seed": 91,
+      "place": "THE PENINSULA OF SMALL REGRETS",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "a small wind that keeps changing its mind",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "The correct answer to “what’s the forecast?” is “yes, probably.”",
+      "text": "--- signal 91 ---\nFORECAST FOR THE PENINSULA OF SMALL REGRETS\nSky: clouds like poorly folded sheets.\nWind: a small wind that keeps changing its mind.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: The correct answer to “what’s the forecast?” is “yes, probably.”"
+    },
+    "92": {
+      "seed": 92,
+      "place": "THE HANGING TOWN OF FOLDED MAPS",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a wind with no destination, only errands",
+      "temperature": "sixteen degrees with the warmth of a recently vacated chair",
+      "advisory": "Keep one window open for rumours and one closed for draughts.",
+      "text": "--- signal 92 ---\nFORECAST FOR THE HANGING TOWN OF FOLDED MAPS\nSky: brief, emphatic sunshine followed by rumour.\nWind: a wind with no destination, only errands.\nTemperature: sixteen degrees with the warmth of a recently vacated chair.\nAdvisory: Keep one window open for rumours and one closed for draughts."
+    },
+    "93": {
+      "seed": 93,
+      "place": "THE DISTRICT OF UNCLAIMED SUNDAYS",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "an even twelve degrees, like a held breath",
+      "advisory": "Best hour: the one immediately after the kettle sings.",
+      "text": "--- signal 93 ---\nFORECAST FOR THE DISTRICT OF UNCLAIMED SUNDAYS\nSky: clouds like poorly folded sheets.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: an even twelve degrees, like a held breath.\nAdvisory: Best hour: the one immediately after the kettle sings."
+    },
+    "94": {
+      "seed": 94,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "high cirrus arranged like a rumour",
+      "wind": "a steady breeze from the margin of the page",
+      "temperature": "fifteen degrees, warmer in patches of good luck",
+      "advisory": "If the sky asks for feedback, say “atmospheric.”",
+      "text": "--- signal 94 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: high cirrus arranged like a rumour.\nWind: a steady breeze from the margin of the page.\nTemperature: fifteen degrees, warmer in patches of good luck.\nAdvisory: If the sky asks for feedback, say “atmospheric.”"
+    },
+    "95": {
+      "seed": 95,
+      "place": "THE COASTAL REPUBLIC OF NEARLY",
+      "sky": "brief, emphatic sunshine followed by rumour",
+      "wind": "a cool current sliding under the day like a plate",
+      "temperature": "a low of eleven, with an unexplained humming",
+      "advisory": "Carry a small biscuit for emergencies. The definition of emergency is yours.",
+      "text": "--- signal 95 ---\nFORECAST FOR THE COASTAL REPUBLIC OF NEARLY\nSky: brief, emphatic sunshine followed by rumour.\nWind: a cool current sliding under the day like a plate.\nTemperature: a low of eleven, with an unexplained humming.\nAdvisory: Carry a small biscuit for emergencies. The definition of emergency is yours."
+    },
+    "96": {
+      "seed": 96,
+      "place": "THE VILLAGE OF ONE LONG AFTERNOON",
+      "sky": "afternoon light with the texture of old paper",
+      "wind": "almost-calm interrupted by one rude puff",
+      "temperature": "twenty-three degrees with a hint of theatrical thunder",
+      "advisory": "Postpone all errands that require a straight face.",
+      "text": "--- signal 96 ---\nFORECAST FOR THE VILLAGE OF ONE LONG AFTERNOON\nSky: afternoon light with the texture of old paper.\nWind: almost-calm interrupted by one rude puff.\nTemperature: twenty-three degrees with a hint of theatrical thunder.\nAdvisory: Postpone all errands that require a straight face."
+    },
+    "97": {
+      "seed": 97,
+      "place": "LOWER MERIDIAN",
+      "sky": "sunlight arriving slightly out of breath",
+      "wind": "wind carrying the last sentence of a conversation two streets away",
+      "temperature": "four degrees, rising to a reluctant maybe",
+      "advisory": "Let the kettle make the first announcement of the day.",
+      "text": "--- signal 97 ---\nFORECAST FOR LOWER MERIDIAN\nSky: sunlight arriving slightly out of breath.\nWind: wind carrying the last sentence of a conversation two streets away.\nTemperature: four degrees, rising to a reluctant maybe.\nAdvisory: Let the kettle make the first announcement of the day."
+    },
+    "98": {
+      "seed": 98,
+      "place": "THE VILLAGE OF ONE LONG AFTERNOON",
+      "sky": "clouds like poorly folded sheets",
+      "wind": "almost no wind, just a suggestion of draught",
+      "temperature": "ten degrees, with a wind-chill of mild foreboding",
+      "advisory": "Wear sensible shoes. The pavement is in a mood.",
+      "text": "--- signal 98 ---\nFORECAST FOR THE VILLAGE OF ONE LONG AFTERNOON\nSky: clouds like poorly folded sheets.\nWind: almost no wind, just a suggestion of draught.\nTemperature: ten degrees, with a wind-chill of mild foreboding.\nAdvisory: Wear sensible shoes. The pavement is in a mood."
+    },
+    "99": {
+      "seed": 99,
+      "place": "SAINT EXPEDITUS OF THE ROUNDABOUT",
+      "sky": "high, pale overcast, professionally unbothered",
+      "wind": "a breeze with a folded note in its pocket",
+      "temperature": "nine degrees and refusing to discuss it",
+      "advisory": "Do not lend money to a clock.",
+      "text": "--- signal 99 ---\nFORECAST FOR SAINT EXPEDITUS OF THE ROUNDABOUT\nSky: high, pale overcast, professionally unbothered.\nWind: a breeze with a folded note in its pocket.\nTemperature: nine degrees and refusing to discuss it.\nAdvisory: Do not lend money to a clock."
+    }
+  }
+}

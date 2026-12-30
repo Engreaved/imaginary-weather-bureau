@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Bureau of Imaginary Weather</title>
+  <meta name="description" content="A deterministic, single-process meteorological simulation system for non-existent jurisdictions. Issue reproducible forecasts for towns that do not exist.">
+  <meta name="theme-color" content="#f2ede1">
+  <link rel="canonical" href="https://engreaved.github.io/imaginary-weather-bureau/">
+  <meta property="og:title" content="The Bureau of Imaginary Weather">
+  <meta property="og:description" content="Deterministic forecasts for jurisdictions that do not exist. Standard-library Python, 4,373,838 combinations, pigeons paid by the hour.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://engreaved.github.io/imaginary-weather-bureau/">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#bureau">Skip to the forecast</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <span class="mark" aria-hidden="true">✦</span>
+      <span>The Bureau of Imaginary Weather</span>
+      <span class="masthead-meta">Est. 2026 · Jurisdictions Not Found</span>
+    </div>
+  </header>
+
+  <main id="bureau" class="page">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="kicker">Deterministic Meteorological Simulation Service</p>
+      <h1 id="page-title">The Bureau of Imaginary Weather</h1>
+      <p class="lede">The Bureau of Imaginary Weather is a deterministic, single-process meteorological simulation system for non-existent jurisdictions. It derives reproducible forecasts from a fixed lexical corpus and a seeded pseudorandom generator, operates without network access, external dependencies, configuration, or telemetry, and makes no representation of predictive accuracy. The Bureau disclaims liability for postponed errands, altered travel plans, dampened expectations, and the independent conduct of its avian contractors.</p>
+      <p class="whimsy">With the formalities concluded: issue a forecast below. The towns have never complained. The pigeons are paid by the hour and their competing bulletin remains, in the Bureau’s view, regrettably partisan.</p>
+    </section>
+
+    <section class="console" aria-labelledby="console-title">
+      <div class="console-head">
+        <p class="section-label">Forecast desk</p>
+        <h2 id="console-title">Issue a bulletin</h2>
+      </div>
+
+      <form id="forecast-form" class="seed-form" novalidate>
+        <label for="seed-input">Signal / seed</label>
+        <div class="control-row">
+          <input id="seed-input" name="seed" type="text" inputmode="numeric" pattern="[+-]?[0-9]+" value="4" autocomplete="off" spellcheck="false" aria-describedby="seed-note">
+          <button type="submit" class="primary">Issue forecast</button>
+          <button type="button" id="random-button" class="secondary">Surprise me</button>
+        </div>
+        <p id="seed-note" class="field-note">Any integer seed. The same seed always returns the same forecast, unlike the weather.</p>
+        <p id="forecast-error" class="error" role="alert" hidden></p>
+      </form>
+
+      <article class="bulletin" aria-live="polite" aria-atomic="true">
+        <header class="bulletin-top">
+          <span id="forecast-signal" class="signal">SIGNAL 4</span>
+          <span class="bulletin-stamp">Issued by the Bureau</span>
+        </header>
+        <h2 id="forecast-place" class="place">The Parish of Borrowed Umbrellas</h2>
+        <dl class="fields">
+          <div class="field">
+            <dt>Sky</dt>
+            <dd id="out-sky">low clouds rearranging themselves into a queue.</dd>
+          </div>
+          <div class="field">
+            <dt>Wind</dt>
+            <dd id="out-wind">a steady breeze from the margin of the page.</dd>
+          </div>
+          <div class="field">
+            <dt>Temperature</dt>
+            <dd id="out-temperature">thirteen degrees, exactly as promised, which is annoying.</dd>
+          </div>
+          <div class="field advisory">
+            <dt>Advisory</dt>
+            <dd id="out-advisory">Carry a small biscuit for emergencies. The definition of emergency is yours.</dd>
+          </div>
+        </dl>
+        <footer class="bulletin-footer">
+          <button type="button" id="copy-button" class="small-button">Copy as text</button>
+          <span class="permalink">Permalink: <a id="permalink" href="?seed=4">?seed=4</a></span>
+        </footer>
+      </article>
+
+      <details class="raw-details">
+        <summary>Plain-text bulletin</summary>
+        <label for="forecast-raw">Machine-friendly forecast text</label>
+        <pre id="forecast-raw">--- signal 4 ---
+FORECAST FOR THE PARISH OF BORROWED UMBRELLAS
+Sky: low clouds rearranging themselves into a queue.
+Wind: a steady breeze from the margin of the page.
+Temperature: thirteen degrees, exactly as promised, which is annoying.
+Advisory: Carry a small biscuit for emergencies. The definition of emergency is yours.</pre>
+      </details>
+    </section>
+
+    <section class="agents" aria-labelledby="agents-title">
+      <p class="section-label">For agents &amp; machines</p>
+      <h2 id="agents-title">The Bureau is legible to other programs.</h2>
+      <p>Everything this page does is deterministic and available without a browser. Pick the door that suits your agent:</p>
+      <ul class="agent-links">
+        <li><a href="llms.txt"><code>llms.txt</code></a><span> — the one-page guide for language-model agents.</span></li>
+        <li><a href="api/forecasts.json"><code>api/forecasts.json</code></a><span> — structured forecasts for seeds 0–99.</span></li>
+        <li><a href="api/vocabulary.json"><code>api/vocabulary.json</code></a><span> — the complete vocabulary and combination count.</span></li>
+        <li><a href="https://github.com/Engreaved/imaginary-weather-bureau/blob/main/mcp_server.py"><code>mcp_server.py</code></a><span> — a standard-library MCP stdio server exposing <code>forecast(seed)</code> and <code>vocabulary()</code>.</span></li>
+        <li><a href="https://github.com/Engreaved/imaginary-weather-bureau"><code>weather_bureau.py</code></a><span> — the canonical offline generator.</span></li>
+      </ul>
+      <p class="agent-note">MCP quick start: <code>python3 mcp_server.py</code> (stdio, JSON-RPC 2.0). No account, no network, no API key. Pigeons not included.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>The Bureau is fiction. Vellichor-on-Sea is not on a map, and no errands were postponed in the making of this page.</p>
+    <p><a href="https://github.com/Engreaved/imaginary-weather-bureau">Source &amp; README</a> · <a href="https://github.com/Engreaved/imaginary-weather-bureau/blob/main/forecasts.md">Forecast archive</a> · <a href="examples/current-defaults.txt">Example output</a></p>
+  </footer>
+  <noscript>
+    <div class="noscript-note">JavaScript is off; showing the Bureau’s default bulletin for signal 4. Enable JavaScript for arbitrary seeds and the “Surprise me” button.</div>
+  </noscript>
+</body>
+</html>

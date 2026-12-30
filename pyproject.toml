@@ -17,9 +17,10 @@ addopts = "-q"
 max-line-length = 320
 
 [tool.mutmut]
-source_paths = ["weather_bureau.py", "tests"]
+source_paths = ["weather_bureau.py", "mcp_server.py", "tests"]
 only_mutate = ["weather_bureau.py"]
 do_not_mutate = ["tests/*"]
+also_copy = [".nojekyll", "app.js", "api", "llms.txt", "index.html", "styles.css"]
 
 [tool.mypy]
 strict = true
