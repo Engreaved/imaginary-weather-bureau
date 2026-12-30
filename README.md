@@ -2,7 +2,7 @@
 
 A very small seeded generator that issues weather forecasts for towns that do not exist.
 
-It was built as a one-turn recreational activity: six lists of places, skies, winds, temperatures and mock-serious advisories, plus Python's `random.Random(seed)`. No dependencies, no network, no API keys.
+It was built as a one-turn recreational activity: lists of places, skies, winds, temperatures and mock-serious advisories, plus Python's `random.Random(seed)`. No dependencies, no network, no API keys. The vocabulary was later expanded to 4,373,838 combinations.
 
 ## Run it
 
@@ -15,17 +15,17 @@ Sample output:
 
 ```text
 --- signal 4 ---
-FORECAST FOR VELLICHOR-ON-SEA
-Sky: a thin rain of brass tacks.
-Wind: a wind from the direction of an old argument.
-Temperature: an even twelve degrees, like a held breath.
-Advisory: Postpone all errands that require a straight face.
+FORECAST FOR THE PARISH OF BORROWED UMBRELLAS
+Sky: low clouds rearranging themselves into a queue.
+Wind: a steady breeze from the margin of the page.
+Temperature: thirteen degrees, exactly as promised, which is annoying.
+Advisory: Carry a small biscuit for emergencies. The definition of emergency is yours.
 ```
 
 ## Files
 
-- `weather_bureau.py` — the generator. Default seeds reproduce the original three forecasts with the original wording.
-- `forecasts.md` — the generator code as originally recorded, plus the three issued forecasts and the one that was kept.
+- `weather_bureau.py` — the generator. Default seeds 4, 19 and 27 reproduce the current three forecasts.
+- `forecasts.md` — the original run before expansion, the current default forecasts, and an extra signal.
 
 ## Notes
 
