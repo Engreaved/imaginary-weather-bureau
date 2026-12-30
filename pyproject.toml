@@ -1,0 +1,25 @@
+[project]
+name = "imaginary-weather-bureau"
+version = "0.1.0"
+description = "A deterministic weather-forecast generator for towns that do not exist."
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.pylint.format]
+max-line-length = 320
+
+[tool.mutmut]
+source_paths = ["weather_bureau.py", "tests"]
+only_mutate = ["weather_bureau.py"]
+do_not_mutate = ["tests/*"]
+
+[tool.mypy]
+strict = true

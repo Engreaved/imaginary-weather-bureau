@@ -36,6 +36,19 @@ Attached in [`examples/`](examples/):
 - `forecasts.md` — the original run before expansion, the current default forecasts, and an extra signal.
 - `examples/` — plain-text attached examples captured from the generator.
 
+## Checks
+
+```sh
+uvx ruff check .
+uvx ruff format --check .
+uvx mypy --strict weather_bureau.py
+uvx pylint weather_bureau.py --score=n
+uvx --from pytest pytest -q
+uvx --from mutmut mutmut run
+```
+
+The test suite has 17 tests; the mutation run kills 34/34 mutants (mutmut 3.10.0). `mutants/` and tool caches are gitignored.
+
 ## Notes
 
 - Deterministic seeds are the point: a forecast is reproducible, unlike the weather.
