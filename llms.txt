@@ -55,6 +55,7 @@ Exit code 0 on success; invalid non-integer seed arguments raise ValueError and 
 - `weather_bureau.py` - canonical generator and vocabulary.
 - `mcp_server.py` - stdio MCP server wrapping it.
 - `app.js`, `index.html`, `styles.css` - interactive Pages interface.
+- `pigeon-in-a-hat.svg` - the Bureau's official pigeon-in-a-hat seal (SVG only; preview-free).
 - `api/` - static JSON snapshots.
 - `tests/` - pytest suite and MCP protocol tests.
 

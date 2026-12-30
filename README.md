@@ -49,6 +49,7 @@ Attached in [`examples/`](examples/):
 - `weather_bureau.py` — the canonical generator. Default seeds 4, 19 and 27 reproduce the current three forecasts.
 - `mcp_server.py` — MCP stdio server wrapping the generator.
 - `index.html`, `styles.css`, `app.js` — interactive GitHub Pages interface (no external scripts or fonts).
+- `pigeon-in-a-hat.svg` — the Bureau’s official seal: a contracted avian forecaster in a bowler hat, clock pin included. Used in the hero as Fig. 1.
 - `api/` — static JSON snapshots for agents that cannot run code or MCP.
 - `llms.txt` — agent-facing guide. `.nojekyll` keeps Pages serving files directly.
 - `forecasts.md` — the original run before expansion, the current default forecasts, and an extra signal.

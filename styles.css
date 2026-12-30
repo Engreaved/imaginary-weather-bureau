@@ -25,11 +25,16 @@ a:hover { color: var(--accent); }
 .masthead-meta { margin-left: auto; color: var(--ink-soft); letter-spacing: .06em; }
 
 .page { max-width: 960px; margin: 0 auto; padding: 2.5rem 1.25rem 1rem; }
-.hero { padding-bottom: 2rem; border-bottom: 1px solid var(--rule); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(190px, 252px); gap: 2rem; align-items: end; padding-bottom: 2rem; border-bottom: 1px solid var(--rule); }
 .kicker, .section-label { margin: 0 0 .5rem; font-family: var(--sans); font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); font-weight: 700; }
 h1 { margin: 0; font-size: clamp(2.35rem, 6vw, 4.6rem); line-height: .98; letter-spacing: -.035em; font-weight: 700; max-width: 14ch; }
 .lede { margin: 1.6rem 0 0; max-width: 72ch; font-size: 1.05rem; }
 .whimsy { margin: 1rem 0 0; max-width: 68ch; color: var(--ink-soft); font-style: italic; }
+.hero-copy { min-width: 0; }
+.seal { margin: 0; justify-self: end; align-self: end; width: 100%; max-width: 252px; }
+.seal img { display: block; width: 100%; height: auto; border: 2px solid var(--ink); box-shadow: 6px 6px 0 var(--paper-deep); background: var(--paper); }
+.seal figcaption { margin-top: .65rem; padding-top: .5rem; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: .64rem; line-height: 1.5; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-soft); }
+@media (max-width: 760px) { .hero { grid-template-columns: 1fr; gap: 1.4rem; } .seal { justify-self: start; max-width: 220px; } }
 
 .console { padding: 2.4rem 0 2.5rem; }
 .console-head h2, .agents h2 { margin: 0 0 1rem; font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -.02em; line-height: 1.1; }
